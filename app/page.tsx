@@ -5,14 +5,14 @@ const buttonClass = "rounded-3xl border border-stone-300 bg-white px-14 py-4 tex
 
 export default function Home() {
   return (
-    <main className="min-h-screen                                                         ">
+    <main className="min-h-screen                                                        ">
       <section className="grid min-h-screen grid-cols-1 md:grid-cols-2">
         <div className="flex flex-col justify-center px-6 py-20 md:px-[12%]">
-          <h1 className="mb-6 text-5xl font-light tracking-tight md:text-7xl">Fruityvice</h1>
-          <p className="max-w-2xl text-xl font-light leading-[1.6] text-stone-800 md:text-[28px]">A powerful webservice which provides data for all kinds of fruit! You can use Fruityvice to find out interesting information about fruit and educate yourself. The webservice is completely free to use and contribute to.</p>
+          <h1 className="mb-6 text-[56px] font-light tracking-tight md:text-7xl">Fruityvice</h1>
+          <p className="max-w-2xl text-[20px] font-light leading-[1.6] text-stone-800 md:text-[28px]">A powerful webservice which provides data for all kinds of fruit! You can use Fruityvice to find out interesting information about fruit and educate yourself. The webservice is completely free to use and contribute to.</p>
           <ScrollButton fragment="1" target="services" className={`mr-auto mt-8 ${buttonClass}` }>Get Started</ScrollButton>
         </div>
-        <div className="group relative flex min-h-80 items-center justify-center overflow-hidden bg-[#d3d3d3] p-10 md:min-h-screen"><img className="w-full object-contain transition-opacity duration-300 group-hover:opacity-45 md:w-[370px]" src="/cherry.png" alt="Fruityvice" /><div className="absolute bottom-0 left-0 translate-y-full bg-[#939691] px-10 py-6 text-lg font-light text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">Artist:<br />J. M.</div></div>
+        <div className="group relative flex min-h-80 items-center justify-center overflow-hidden bg-[#d3d3d3] md:min-h-screen"><img className=" object-contain transition-opacity duration-300 group-hover:opacity-45 md:w-[370px]" src="/cherry.png" alt="Fruityvice" /><div className="absolute bottom-0 left-0 translate-y-full bg-[#939691] px-10 py-6 text-lg font-light text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">Artist:<br />J. M.</div></div>
       </section>
 
       <section id="services" className="grid min-h-[66.666vh] grid-cols-1 md:grid-cols-3">

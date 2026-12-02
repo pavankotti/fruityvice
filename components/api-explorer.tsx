@@ -17,7 +17,8 @@ export function ApiExplorer() {
     try {
       const apiResponse = await fetch(`/api/fruityvice/${path}`);
       const data = await apiResponse.json();
-      if (!apiResponse.ok) throw new Error(data.message ?? "Unable to load data.");
+      if (!apiResponse.ok)
+        alert("Not found")
       setResponse(JSON.stringify(data, null, 2));
     } catch (requestError) {
       setResponse("");
