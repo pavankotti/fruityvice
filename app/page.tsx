@@ -1,69 +1,39 @@
-import Image from "next/image";
+import { ApiExplorer } from "@/components/api-explorer";
+import { ScrollButton } from "@/components/scroll-button";
+
+const buttonClass = "rounded-3xl border border-stone-300 bg-white px-14 py-4 text-sm font-medium uppercase tracking-[0.2em] text-stone-900 transition hover:bg-sky-700 hover:text-white";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="min-h-screen                                                         ">
+      <section className="grid min-h-screen grid-cols-1 md:grid-cols-2">
+        <div className="flex flex-col justify-center px-6 py-20 md:px-[12%]">
+          <h1 className="mb-6 text-5xl font-light tracking-tight md:text-7xl">Fruityvice</h1>
+          <p className="max-w-2xl text-xl font-light leading-[1.6] text-stone-800 md:text-[28px]">A powerful webservice which provides data for all kinds of fruit! You can use Fruityvice to find out interesting information about fruit and educate yourself. The webservice is completely free to use and contribute to.</p>
+          <ScrollButton fragment="1" target="services" className={`mr-auto mt-8 ${buttonClass}` }>Get Started</ScrollButton>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="group relative flex min-h-80 items-center justify-center overflow-hidden bg-[#d3d3d3] p-10 md:min-h-screen"><img className="w-full object-contain transition-opacity duration-300 group-hover:opacity-45 md:w-[370px]" src="/cherry.png" alt="Fruityvice" /><div className="absolute bottom-0 left-0 translate-y-full bg-[#939691] px-10 py-6 text-lg font-light text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">Artist:<br />J. M.</div></div>
+      </section>
+
+      <section id="services" className="grid min-h-[66.666vh] grid-cols-1 md:grid-cols-3">
+        <div className="group relative flex min-h-80 items-center justify-center overflow-hidden bg-[#d3d3d3] p-10 md:col-span-1 md:min-h-[66.666vh]"><img className="w-[240px] object-contain transition-opacity duration-300 group-hover:opacity-45 md:w-[300px]" src="/watermelon.png" alt="Watermelon slice" /><div className="absolute bottom-0 left-0 translate-y-full bg-[#939691] px-10 py-6 text-lg font-light text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">Artist:<br />J. M.</div></div>
+        <div className="flex flex-col justify-center bg-white px-6 py-20 md:col-span-2 md:px-[9%]">
+          <h2 className="text-4xl font-light tracking-tight md:text-6xl">What functions does it provide?</h2>
+          <p className="mt-8 max-w-4xl text-lg font-light leading-[1.6] text-stone-800 md:text-[24px]">With Fruityvice you can receive interesting data from any fruit of your choosing. On top of that you can add fruits by yourself as well! Added fruits will first have to be approved by an admin to avoid any errors in the data. The shown data is based on 100 grams of the listed fruit.</p>
+          <ScrollButton fragment="2" target="how-it-works" className={`mt-12 w-fit ${buttonClass}`}>Learn More</ScrollButton>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section id="how-it-works" className="grid min-h-[66.666vh] grid-cols-1 bg-white md:grid-cols-3">
+        <div className="flex flex-col justify-center px-6 py-20 md:col-span-2 md:px-[6%]">
+          <h2 className="text-4xl font-light tracking-tight md:text-6xl">How does it work?</h2>
+          <p className="mt-8 max-w-3xl text-lg font-light leading-[1.6] text-stone-800 md:text-[24px]">Currently the webservice consists of two functions: receiving data for a specific fruit or all fruit, and a function to add your own data. To receive the shown data, make an HTTP GET call on the resource <strong>/api/fruit/&#123;id&#125;</strong> or <strong>/api/fruit/&#123;name&#125;</strong> of this website&apos;s IP. To add data, make a HTTP PUT call on the resource /api/fruit with the data of a fruit in JSON format in the request body. An ID does not have to be provided.</p>
+          <ScrollButton fragment="3" target="api-explorer" className={`mt-12 w-fit ${buttonClass}`}>Try It!</ScrollButton>
+        </div>
+        <div className="flex min-h-80 items-center justify-center overflow-hidden p-8 md:col-span-1 md:border-l md:border-t-0"><img className="w-full" src="/apiexample.png" alt="Fruityvice API response example" /></div>
+      </section>
+
+      <ApiExplorer />
+    </main>
   );
 }
